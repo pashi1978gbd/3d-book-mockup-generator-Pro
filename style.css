@@ -58,6 +58,35 @@ select{
 .upload-box input{
   display:none;
 }
+/* UPLOAD SECTION */
+
+.upload-section{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+.full-wrap-upload{
+  height:120px;
+  border-color:#b4572c;
+  background:#f3e8df;
+  text-align:center;
+  padding:12px;
+}
+
+.full-wrap-upload small{
+  display:inline-block;
+  margin-top:8px;
+  font-size:12px;
+  font-weight:400;
+  color:#8a6755;
+}
+
+.upload-box:hover{
+  border-color:#b4572c;
+  background:#f5ebe2;
+  transition:0.25s;
+}
 
 .grid-2{
   display:grid;
@@ -147,4 +176,22 @@ button:hover{
   button{
     font-size:18px;
   }
+}
+
+/* SPINE WIDTH CONTROL */
+
+.spine-control {
+  margin-top: 20px;
+}
+
+.spine-control input {
+  width: 85%;
+  accent-color: #b4572c;
+}
+
+.spine-control span {
+  font-size: 13px;
+  font-weight: 600;
+  margin-left: 8px;
+  color: #8a6755;
 }
