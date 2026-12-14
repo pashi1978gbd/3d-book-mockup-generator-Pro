@@ -13,11 +13,25 @@
 
   <!-- LEFT PANEL -->
   <aside class="panel">
+    <!-- BOOK COVER UPLOAD -->
     <h2>BOOK COVER</h2>
-    <label class="upload-box">
-      <input type="file" id="coverUpload" accept="image/*">
-      <span>Upload Book Cover</span>
-    </label>
+
+    <div class="upload-section">
+
+        <label class="upload-box">
+            <input type="file" id="coverUpload" accept="image/*">
+            <span>Upload Front Cover Only</span>
+        </label>
+
+        <label class="upload-box full-wrap-upload">
+            <input type="file" id="fullWrapUpload" accept="image/*">
+            <span>
+                Upload Full-Wrap Cover<br>
+                <small>Back Cover + Spine + Front Cover</small>
+            </span>
+        </label>
+
+    </div>
 
     <h2>BOOK TITLE</h2>
     <input type="text" id="bookTitle" placeholder="Your Book Title">
@@ -54,6 +68,20 @@
         <h2>TILT</h2>
         <input type="range" id="tiltRange" min="-25" max="25" value="0">
       </div>
+    </div>
+
+        <!-- SPINE WIDTH CONTROL -->
+    <div class="spine-control">
+      <h2>SPINE WIDTH (%)</h2>
+      <input
+        type="range"
+        id="spineWidthRange"
+        min="3"
+        max="15"
+        step="0.5"
+        value="6"
+      >
+      <span id="spineWidthValue">6%</span>
     </div>
 
     <button id="exportBtn">Export PNG</button>
